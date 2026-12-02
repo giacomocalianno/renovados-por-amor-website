@@ -89,7 +89,7 @@ Photographs from [Unsplash](https://unsplash.com/) by Amonwat Dumkrut, Bram Wout
 
 ## Author
 
-Built and maintained by **Giacomo Calianno** – [LinkedIn](www.linkedin.com/in/giacomo-calianno-01153719a)
+Built and maintained by **Giacomo Calianno** – [LinkedIn](https://www.linkedin.com/in/giacomo-calianno-01153719a))
 
 ## License
 
