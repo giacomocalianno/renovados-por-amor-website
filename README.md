@@ -1,4 +1,4 @@
-# ARPA – Renovados por Amor
+<img width="800" height="506" alt="donation-desktop" src="https://github.com/user-attachments/assets/bd17aa51-b1db-4570-b857-6883a1a05def" /># ARPA – Renovados por Amor
 
 Bilingual (Spanish / English), accessible and SEO-ready website for **Asociación Renovados por Amor (ARPA)**, a Guatemalan nonprofit working for children's medical care, nutrition and education.
 
@@ -6,7 +6,7 @@ Bilingual (Spanish / English), accessible and SEO-ready website for **Asociació
 
 | Home | Donation page (desktop) | Donation page (mobile) |
 | --- | --- | --- |
-| ![Home](<img width="800" height="506" alt="home-desktop" src="https://github.com/user-attachments/assets/0fd1e7a2-065a-4cf7-a3ab-e42a0b5791a9" /> | ![Donation page, desktop](![Uploading donation-desktop.jpg…]() | ![Donation page, mobile](<img width="750" height="1624" alt="donation-mobile" src="https://github.com/user-attachments/assets/39f682d1-2dcb-48a1-9516-135aa4425927" /> |
+| <img width="800" height="506" alt="home-desktop" src="https://github.com/user-attachments/assets/0fd1e7a2-065a-4cf7-a3ab-e42a0b5791a9" /> | <img width="750" height="1624" alt="donation-mobile" src="https://github.com/user-attachments/assets/39f682d1-2dcb-48a1-9516-135aa4425927" /> |
 
 ## What the site does
 
